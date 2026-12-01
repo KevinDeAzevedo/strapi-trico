@@ -1,5 +1,4 @@
 module.exports = ({ env }) => ({
-  // ...
   email: {
     config: {
       provider: "nodemailer",
@@ -10,7 +9,6 @@ module.exports = ({ env }) => ({
           user: env("SMTP_USERNAME"),
           pass: env("SMTP_PASSWORD"),
         },
-        // ... any custom nodemailer options
       },
       settings: {
         defaultFrom: "postmaster@trico-ontheroad.com",
@@ -18,35 +16,7 @@ module.exports = ({ env }) => ({
       },
     },
   },
-  slugify: {
-    enabled: true,
-    config: {
-      contentTypes: {
-        country: {
-          field: "slug",
-          references: "name",
-        },
-        location: {
-          field: "slug",
-          references: "title",
-        },
-        article: {
-          field: "slug",
-          references: "title",
-        },
-      },
-    },
-  },
   seo: {
     enabled: true,
   },
-  transformer: {
-    enabled: true,
-    config: {
-      responseTransforms: {
-        removeAttributesKey: true,
-      },
-    },
-  },
-  // ...
 });
