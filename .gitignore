@@ -116,3 +116,6 @@ build
 
 # Strapi generated
 .strapi
+
+# Strapi v5 generated TypeScript types
+types/generated
