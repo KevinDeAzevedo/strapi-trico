@@ -11,9 +11,9 @@
   },
   "dependencies": {
     "@strapi-community/plugin-seo": "^2.1.1",
-    "@strapi/plugin-users-permissions": "5.64.0",
-    "@strapi/provider-email-nodemailer": "5.64.0",
-    "@strapi/strapi": "5.64.0",
+    "@strapi/plugin-users-permissions": "5.66.0",
+    "@strapi/provider-email-nodemailer": "5.66.0",
+    "@strapi/strapi": "5.66.0",
     "better-sqlite3": "12.8.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
@@ -34,7 +34,7 @@
   "devDependencies": {},
   "overrides": {
     "ws": "^8.23.1",
-    "@hono/node-server@1": "^2.1.11",
+    "@hono/node-server": "^2.1.11",
     "minimatch@11": "^11.0.10",
     "glob@13": "^14.0.7",
     "rimraf": {
